@@ -1,6 +1,6 @@
 annotated-types==0.7.0
-anyio==4.13.0
-certifi==2026.2.25
+anyio @ https://patch.socket.dev/patch/pypi/anyio/4.13.0/906e3144-d6f1-4cb9-a7e3-83454e0cd291/ac34d26f-edf6-41e8-80ec-8e416c9bec8e/anyio-4.13.0-py3-none-any.whl#sha256=df03c55951018e14c291f941dd46d3293acc681e679041ef2b41d84754cf8b78
+certifi @ https://patch.socket.dev/patch/pypi/certifi/2026.2.25/5e1ff53f-8c97-468d-abdc-6544eb7ddede/b7a2d2f6-2b99-4406-899b-a385dae68b1c/certifi-2026.2.25-py3-none-any.whl#sha256=b11e03e7cf9e6fc396a9bea532acea02078aecd29c0b370e074d2e4bdedfcb40
 charset-normalizer==3.4.6
 colorama==0.4.6
 distro==1.9.0
